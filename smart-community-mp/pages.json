@@ -1,16 +1,130 @@
 {
-	"pages": [ 
+	"pages": [
+		{
+			"path": "pages/login/login",
+			"style": {
+				"navigationBarTitleText": "登录",
+				"navigationBarBackgroundColor": "#f8f8f8",
+				"navigationBarTextStyle": "black"
+			}
+		},
+		{
+			"path": "pages/profile/profile",
+			"style": {
+				"navigationBarTitleText": "完善个人信息",
+				"navigationBarBackgroundColor": "#f8f8f8",
+				"navigationBarTextStyle": "black"
+			}
+		},
 		{
 			"path": "pages/index/index",
 			"style": {
-				"navigationBarTitleText": "uni-app"
+				"navigationBarTitleText": "智慧社区",
+				"navigationBarBackgroundColor": "#07c160",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/survey/index",
+			"style": {
+				"navigationBarTitleText": "城市体检问卷",
+				"navigationBarBackgroundColor": "#07c160",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/survey/detail",
+			"style": {
+				"navigationBarTitleText": "填写问卷",
+				"navigationBarBackgroundColor": "#07c160",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/report/index",
+			"style": {
+				"navigationBarTitleText": "随手拍",
+				"navigationBarBackgroundColor": "#07c160",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/report/create",
+			"style": {
+				"navigationBarTitleText": "提交反馈",
+				"navigationBarBackgroundColor": "#07c160",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/report/detail",
+			"style": {
+				"navigationBarTitleText": "反馈详情",
+				"navigationBarBackgroundColor": "#07c160",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/mine/index",
+			"style": {
+				"navigationBarTitleText": "我的",
+				"navigationBarBackgroundColor": "#07c160",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/mine/feedback",
+			"style": {
+				"navigationBarTitleText": "我的反馈",
+				"navigationBarBackgroundColor": "#07c160",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/mine/points",
+			"style": {
+				"navigationBarTitleText": "积分中心",
+				"navigationBarBackgroundColor": "#07c160",
+				"navigationBarTextStyle": "white"
 			}
 		}
 	],
+	"tabBar": {
+		"color": "#999999",
+		"selectedColor": "#07c160",
+		"backgroundColor": "#ffffff",
+		"borderStyle": "black",
+		"list": [
+			{
+				"pagePath": "pages/index/index",
+				"text": "首页",
+				"iconPath": "static/tabbar/home.png",
+				"selectedIconPath": "static/tabbar/home_selected.png"
+			},
+			{
+				"pagePath": "pages/survey/index",
+				"text": "问卷",
+				"iconPath": "static/tabbar/survey.png",
+				"selectedIconPath": "static/tabbar/survey_selected.png"
+			},
+			{
+				"pagePath": "pages/report/index",
+				"text": "随手拍",
+				"iconPath": "static/tabbar/report.png",
+				"selectedIconPath": "static/tabbar/report_selected.png"
+			},
+			{
+				"pagePath": "pages/mine/index",
+				"text": "我的",
+				"iconPath": "static/tabbar/mine.png",
+				"selectedIconPath": "static/tabbar/mine_selected.png"
+			}
+		]
+	},
 	"globalStyle": {
 		"navigationBarTextStyle": "black",
-		"navigationBarTitleText": "uni-app",
-		"navigationBarBackgroundColor": "#F8F8F8",
+		"navigationBarTitleText": "智慧社区",
+		"navigationBarBackgroundColor": "#07c160",
 		"backgroundColor": "#F8F8F8"
 	},
 	"uniIdRouter": {}
